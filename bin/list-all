@@ -30,4 +30,4 @@ list_all_versions() {
     grep -o 'refs/tags/v.*' | cut -d/ -f3 | sed 's/^v//'
 }
 
-list_all_versions | sort_versions | xargs
+list_all_versions | sort_versions | paste -sd' ' -
